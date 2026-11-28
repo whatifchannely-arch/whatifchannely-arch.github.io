@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What If? Stories</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain, honest, legal-but-readable; a small creator's rules in their own words.
+   IDEA: a town notice board: one pinned sheet per policy.
+   PICTURE: a blocky little town skyline drawn in SVG above the sheet.
+   COLOUR and TYPE: sky blue ground, warm white sheet, block-red accent; Fredoka titles, Inter body.
+   LAYOUT: header with skyline, a row of section links, one readable column of notices. */
+:root{color-scheme:light dark;--bg:light-dark(#dcecf7,#0f1b24);--sheet:light-dark(#fffdf8,#16242f);--ink:light-dark(#18232b,#e8eef2);--muted:light-dark(#4f5d66,#a9b6be);--red:#d8402f;--rule:light-dark(#d9e2e8,#273845)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+header{padding:clamp(28px,4vw,56px) max(5vw,16px) 0;max-width:1000px;margin:0 auto}
+h1,h2,h3{font-family:Fredoka,Inter,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,48px)}
+.lead{color:var(--muted);max-width:62ch;margin:10px 0 0}
+.town{display:block;width:100%;height:auto;margin-top:18px}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav .in{max-width:1000px;margin:0 auto;padding:10px max(5vw,16px);display:flex;gap:8px;flex-wrap:wrap}
+nav a{flex:none;color:var(--ink);text-decoration:none;padding:10px 14px;border-radius:999px;background:var(--sheet);border:1px solid var(--rule);font-weight:600;font-size:15px}
+nav a:hover,nav a:focus-visible{border-color:var(--red);outline:none}
+main{max-width:1000px;margin:0 auto;padding:24px max(5vw,16px) 64px;display:grid;gap:24px}
+section{background:var(--sheet);border:1px solid var(--rule);border-radius:14px;padding:clamp(20px,3.5vw,40px);box-shadow:0 10px 24px -18px rgba(0,0,0,.35)}
+section h2{font-size:clamp(26px,3.4vw,34px)}
+section h3{font-size:20px;margin-top:26px}
+section p,section li{max-width:70ch}
+.meta{color:var(--muted);font-size:14px;margin:6px 0 18px}
+ul{padding-left:1.2em}
+a{color:var(--red)}
+.note{border-left:4px solid var(--red);padding:8px 14px;margin:18px 0;background:light-dark(#fff3ef,#2a1b18);border-radius:0 8px 8px 0}
+footer{max-width:1000px;margin:0 auto;padding:0 max(5vw,16px) 48px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<header>
+  <h1>What If? Stories: privacy policy and terms</h1>
+  <p class="lead">These rules cover the What If? Stories channel and its publishing tool, "WhatIf Studio Publisher". The tool posts our own animated videos to our own accounts and reads the statistics of those posts. It is not offered to the public and it does not collect information about the people who watch our videos.</p>
+  <svg class="town" viewBox="0 0 1000 150" role="img" aria-label="A row of blocky houses, a fountain and a lighthouse by the water">
+    <rect x="0" y="122" width="1000" height="28" fill="#4f9a5b"/>
+    <rect x="820" y="126" width="180" height="24" fill="#3c7fb8"/>
+    <defs><g id="h"><rect x="0" y="0" width="80" height="60" fill="#f2c14e"/><polygon points="-8,0 40,-36 88,0" fill="#d8402f"/><rect x="30" y="28" width="20" height="32" fill="#7a4a2a"/><rect x="8" y="12" width="16" height="14" fill="#cfe8ff"/><rect x="56" y="12" width="16" height="14" fill="#cfe8ff"/></g></defs>
+    <use href="#h" x="40" y="62"/><use href="#h" x="160" y="62"/><use href="#h" x="280" y="62"/>
+    <rect x="420" y="104" width="70" height="18" fill="#b8c2c8"/><rect x="448" y="84" width="14" height="22" fill="#9fb0ba"/>
+    <use href="#h" x="540" y="62"/><use href="#h" x="660" y="62"/>
+    <rect x="880" y="30" width="34" height="96" fill="#fffdf8" stroke="#d8402f" stroke-width="4"/><polygon points="872,30 897,6 922,30" fill="#d8402f"/><rect x="884" y="34" width="26" height="12" fill="#f2c14e"/>
+  </svg>
+</header>
+<nav aria-label="Sections"><div class="in"><a href="#privacy">Privacy policy</a><a href="#terms">Terms of service</a><a href="#data-deletion">Data deletion</a><a href="#contact">Contact</a></div></nav>
+<main>
+<section id="privacy">
+  <h2>Privacy policy</h2>
+  <p class="meta">Effective 28 November 2026 · Applies to the What If? Stories channels and the WhatIf Studio Publisher tool</p>
+  <h3>Who we are</h3>
+  <p>What If? Stories is a small independent channel that makes short animated "What if?" stories in a blocky, Roblox-inspired style. It publishes on YouTube, TikTok, Instagram and Facebook. WhatIf Studio Publisher is the private tool we use to upload our own videos to those accounts and to read how they performed. It is not affiliated with or endorsed by Roblox, YouTube, Google, TikTok or Meta.</p>
+  <h3>What the tool accesses</h3>
+  <ul>
+    <li><strong>Our own accounts only.</strong> The tool signs in to the What If? Stories accounts that we own: the YouTube channel, the TikTok account, the Instagram professional account and the Facebook Page. It does not sign in to anyone else's account and does not ask other people to connect theirs.</li>
+    <li><strong>Publishing.</strong> It uploads videos we made, with their titles, descriptions, captions and hashtags, and schedules when they go live.</li>
+    <li><strong>Statistics.</strong> It reads totals for our own posts (for example views, watch time, average percentage watched, likes, comments, shares, saves and follower changes) so we can learn which stories work better.</li>
+    <li><strong>No viewer data.</strong> We do not collect, store or sell names, messages, contact details or any other personal information of people who watch, like or comment on our videos. Where a platform's statistics are aggregated, we only use the totals.</li>
+  </ul>
+  <h3>How the information is used and stored</h3>
+  <p>Statistics are saved as plain notes and files on the channel owner's own computer, where they help plan future episodes, posting times and hashtags. Sign-in keys for the platforms are stored on that computer in a private folder only the owner can read, and are never published or shared.</p>
+  <p>To write, voice and check our videos we use AI services (OpenAI, Anthropic and Google). We send them our own scripts, our own video frames and our own post statistics. We never send them personal information about viewers.</p>
+  <h3>Sharing</h3>
+  <p>We do not sell or rent data, and we do not share it with advertisers or data brokers. Information only goes to the platforms themselves when we publish or request our own statistics, and to the AI services described above for our own content.</p>
+  <h3>YouTube API Services</h3>
+  <p>WhatIf Studio Publisher uses YouTube API Services to upload videos to our own YouTube channel and to read that channel's statistics. By using it, the account owner agrees to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Access can be withdrawn at any time from the <a href="https://myaccount.google.com/permissions">Google security settings page</a>.</p>
+  <h3>TikTok, Instagram and Facebook</h3>
+  <p>Posting and statistics on TikTok use TikTok's official Content Posting and Display APIs; on Instagram and Facebook they use Meta's official Graph API. Each platform's own privacy policy applies to the content we post there. Access can be withdrawn from each platform's app settings at any time.</p>
+  <h3>Children</h3>
+  <p>Our videos are made for a general teen and adult audience (13+) and are not designed for children under 13. We do not knowingly collect personal information from children.</p>
+  <h3>Retention</h3>
+  <p>We keep statistics for as long as they are useful for planning the channel, and delete them when the channel stops operating or on request (see Data deletion). Sign-in keys are deleted as soon as access is withdrawn.</p>
+  <h3>Changes</h3>
+  <p>If this policy changes, we update this page and its effective date.</p>
+</section>
+<section id="terms">
+  <h2>Terms of service</h2>
+  <p class="meta">Effective 28 November 2026</p>
+  <p>WhatIf Studio Publisher is a private tool operated by the owner of What If? Stories for their own accounts. It is not offered to the public and no other person may use it or connect an account to it.</p>
+  <ul>
+    <li>Everything it posts is original, fictional animated content made for the What If? Stories channel, labelled as AI-assisted where a platform asks for that label.</li>
+    <li>It follows each platform's own terms, community guidelines and API policies, including the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, TikTok's Terms of Service and Meta's Platform Terms.</li>
+    <li>It does not post on anyone else's behalf, scrape other accounts, buy engagement or automate likes, follows or comments.</li>
+    <li>The tool and the videos are provided as they are. The channel owner is responsible for what is published.</li>
+  </ul>
+  <p>The What If? Stories videos, characters and stories are © What If? Stories. Roblox is a trademark of Roblox Corporation; this channel is not affiliated with Roblox.</p>
+</section>
+<section id="data-deletion">
+  <h2>Data deletion</h2>
+  <p>The tool only stores data about our own accounts. If you believe it holds anything about you, or you want data removed, email us at the address below with "Data deletion" in the subject. We will reply within 30 days and confirm what was deleted.</p>
+  <div class="note">To withdraw the tool's access to an account: on Google, use the Google security settings page; on Facebook and Instagram, remove "WhatIf Studio Publisher" under Settings, Business integrations; on TikTok, remove it under Settings, Security, Apps and services. Withdrawing access stops all posting and statistics for that account.</div>
+</section>
+<section id="contact">
+  <h2>Contact</h2>
+  <p>What If? Stories, United States<br>Email: <a href="mailto:whatifchannel.y@gmail.com">whatifchannel.y@gmail.com</a> (whatifchannel.y@gmail.com)</p>
+</section>
+</main>
+<footer>© 2026 What If? Stories. Last updated 28 November 2026.</footer>
+</body>
+</html>
